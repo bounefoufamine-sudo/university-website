@@ -3,11 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <title>University Website</title>
+<style>
+.welcome-title {
+   color: #D4A017;
+   text-align: center;
+   font-size: 38px;
+   font-weight: bold;
+}
+.section-title {
+    color: #17365D;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    margin: 30px 0 15px;
+}
+.description-box {
+    background-color: #F4F7FB;
+    border-left: 5px solid #D4A017;
+    padding: 20px;
+    margin: 20px auto;
+    width: 85%;
+    border-radius: 10px;
+    line-height: 1.8;
+    font-size: 17px;
+    color: #333333;
+}
+</style>
 </head>
 <body>
     <center>
         <img src="logo.png" width="120" alt="University Logo">
-        <h1>Welcome to our University</h1>
+        <h1 class="welcome-title">
+            Welcome to our University
+        </h1>
         <h2>Discover our University</h2>
         <iframe
               width="560"
@@ -17,8 +45,8 @@
               allowfullscreen>
         </iframe>
     </center> 
-    <h2>About Our University</h2>
-    <p>University Introduction:
+    <h2 class="section-title">About Our University</h2>
+    <p class="description-box">University Introduction:
 
 Tipaza University is a public institution with a scientific, cultural, and professional character, enjoying legal personality and financial independence. It was promoted to university status according to Executive Decree No. 25-267 dated October 7, 2025, which established Tipaza University.
 
@@ -44,6 +72,7 @@ Tipaza University is located in the upper part of the city of Tipaza on the bank
     <label for="registration">Registration Number:</label><br>
     <input type="text" id="registration" name="registration" placeholder="Enter your registration number" required>
     <br></br>
+    <button type="submit">Submit</button>
 
 </form>
 </body>
